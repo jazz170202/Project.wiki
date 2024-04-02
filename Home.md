@@ -1,1 +1,1 @@
-Welcome to the Project wiki!
+Команди използвани в киберсигурността
